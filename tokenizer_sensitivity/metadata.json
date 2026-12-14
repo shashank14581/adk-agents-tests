@@ -1,0 +1,14 @@
+{
+  "tokenizer": "synthetic SentencePiece BPE, vocabulary 256, independent seed 777",
+  "test_per_seed": 50,
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "policy": "frozen regex-reward-trained policies",
+  "llm_calls": 0,
+  "adk_calls": 0
+}
