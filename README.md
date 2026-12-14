@@ -59,3 +59,7 @@ This path is provided but has not been executed here. It still uses the benchmar
 ## Files
 
 `benchmark.py` generates all episodes, executes factorial comparisons, writes per-query rows, summary, contrasts, learned weights and metadata. `aak_core.py` is the offline reduced transcription. `tokenizer_sensitivity.py` re-tokenizes frozen policy outputs. `results/` and `tokenizer_sensitivity/` hold the completed outputs. `run.log` is the primary execution log. The `LICENSE` file reproduces the upstream MIT notice for the algorithm transcription.
+
+## Reproduction audit and stronger controls (14 December 2026)
+
+See [REPRODUCTION_AUDIT.md](REPRODUCTION_AUDIT.md) for the exact rerun, artifact verification and exploratory additional controls. A simple validation-tuned threshold on flat mean-pooled evidence achieves **275.49 proxy tokens and 91.65% hit rate**, compared with 310.33 and 89.05% for tree + Q. Thus the original result against root fixed k=6 does not establish a unique tree-attention or RL advantage. Run `python additional_controls.py` for all 18 new comparison rows and `python verify_artifacts.py` after regenerating the primary and tokenizer outputs.
