@@ -1,0 +1,30 @@
+{
+  "backend": "offline",
+  "tokenizer": "regex",
+  "token_count_type": "regex proxy",
+  "upstream_reference_commit": "e4d787ead45cf91e1c8850b59c82f997e862ad70",
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "train_per_seed": 800,
+  "validation_per_seed": 200,
+  "test_per_seed": 400,
+  "epochs": 5,
+  "budgets": [
+    1,
+    2,
+    3,
+    4,
+    6
+  ],
+  "reward_cost_weight": 0.35,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy": "2.3.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "llm_calls": 0,
+  "adk_calls": 0
+}
