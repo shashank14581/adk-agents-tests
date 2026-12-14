@@ -1,17 +1,15 @@
-<PARSED TEXT FOR SHEET: 1 / 1 TABS
-TAB NAME: summary(2).csv>
-index,tree,mode,n,mean_tokens,hit_rate
-0,False,fixed_k1,250,93.0,0.504
-1,False,fixed_k2,250,185.016,0.548
-2,False,fixed_k3,250,277.548,0.612
-3,False,fixed_k4,250,368.812,0.656
-4,False,fixed_k6,250,554.488,0.792
-5,False,fixed_tuned,250,185.232,0.568
-6,False,adaptive_q,250,246.012,0.592
-7,True,fixed_k1,250,92.884,0.6
-8,True,fixed_k2,250,186.332,0.684
-9,True,fixed_k3,250,279.676,0.796
-10,True,fixed_k4,250,370.192,0.86
-11,True,fixed_k6,250,554.204,0.972
-12,True,fixed_tuned,250,259.956,0.78
-13,True,adaptive_q,250,334.092,0.888
+tree,mode,n,mean_tokens,hit_rate
+False,fixed_k1,250,93.0,0.504
+False,fixed_k2,250,185.016,0.548
+False,fixed_k3,250,277.548,0.612
+False,fixed_k4,250,368.812,0.656
+False,fixed_k6,250,554.488,0.792
+False,fixed_tuned,250,185.232,0.568
+False,adaptive_q,250,246.012,0.592
+True,fixed_k1,250,92.884,0.6
+True,fixed_k2,250,186.332,0.684
+True,fixed_k3,250,279.676,0.796
+True,fixed_k4,250,370.192,0.86
+True,fixed_k6,250,554.204,0.972
+True,fixed_tuned,250,259.956,0.78
+True,adaptive_q,250,334.092,0.888
